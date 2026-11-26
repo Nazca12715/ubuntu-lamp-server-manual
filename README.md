@@ -2,7 +2,7 @@
 
 Ubuntu Server 仮想マシンの初期構築から、SSHセキュリティ強化、Apacheバーチャルホスト・Basic認証、LAMPスタックによるWordPress運用、Linuxユーザー管理までを再現可能な手順書としてまとめたインフラ構築リポジトリです。
 
-大学（東京工科大学 コンピュータサイエンス学部）のプロジェクト演習Bにて作成し、他2本のレポートとあわせて**学部長賞**を受賞しました。講義におけるWindows（WSL）前提の演習環境を、**Apple Silicon Mac（UTM）＋ネイティブSSH/SCP**で完結させるための差分検証も含めています。
+大学（東京工科大学 コンピュータサイエンス学部）のプロジェクト演習Bにて作成し、<a href='https://github.com/Nazca12715/ProEnA_DiscordDialogueBot/>他2本のレポート</a>とあわせて**学部長賞**を受賞しました。講義におけるWindows（WSL）前提の演習環境を、**Apple Silicon Mac（UTM）＋ネイティブSSH/SCP**で完結させるための差分検証も含めています。
 
 A reproducible infrastructure runbook covering Ubuntu Server VM provisioning, SSH hardening, Apache virtual hosts & Basic Auth, LAMP/WordPress deployment, Linux user administration, and macOS/UTM workflow adaptations.
 
